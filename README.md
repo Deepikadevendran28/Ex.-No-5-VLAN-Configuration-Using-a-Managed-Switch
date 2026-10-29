@@ -61,9 +61,29 @@ Switch(config-if-range)# exit<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on switch<br>
+
+<img width="1366" height="720" alt="Screenshot 2026-10-29 153246" src="https://github.com/user-attachments/assets/6d2916cc-dcb1-4f31-a1c3-7ea83e79ad4d" />
+
+<img width="1366" height="720" alt="Screenshot 2026-10-29 153503" src="https://github.com/user-attachments/assets/5277489c-32df-46fc-bdcf-41e508115984" />
+
+
+
 •	PC IP settings<br>
+
+<img width="1366" height="720" alt="Screenshot 2026-10-29 153858" src="https://github.com/user-attachments/assets/fafe3e0e-dc7e-4d16-97e6-aa722c4120c8" />
+
+
+
 •	Successful ping between PCs in the same VLAN<br>
+
+<img width="1366" height="720" alt="Screenshot 2026-10-29 153331" src="https://github.com/user-attachments/assets/796b9c1c-029a-4e1e-845b-8030ea030752" />
+
+
 •	Failed ping between PCs in different VLANs<br>
+
+<img width="1366" height="720" alt="Screenshot 2026-10-29 153444" src="https://github.com/user-attachments/assets/5a432b20-86c1-47cd-a79b-85ed1c7608d5" />
+
+
 ________________________________________
 # Result
 Successfully created and configured VLANs on a managed switch. Verified that only PCs within the same VLAN could communicate with each other.
